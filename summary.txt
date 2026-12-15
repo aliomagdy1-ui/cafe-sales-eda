@@ -1,0 +1,9 @@
+Cafe sales, Jan-Jun 2026 (synthetic data)
+rows: 7,526   orders: 5,088   days: 181
+total revenue: 338,876 EGP
+average order value: 66.6 EGP   median: 57 EGP
+best day: 09 May 2026 with 3,968 EGP
+top product: Chicken Sandwich (76,975 EGP, 22.7% of revenue)
+top three products make up 56.9% of revenue
+Friday+Saturday share of revenue: 38.4% (2 days out of 7)
+busiest hour: 19:00
